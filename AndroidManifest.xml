@@ -13,7 +13,7 @@
             android:allowBackup="false"
             android:usesCleartextTraffic="false"
             android:enableOnBackInvokedCallback="false"
-            android:theme="@android:style/Theme.DeviceDefault.DayNight">
+            android:theme="@android:style/Theme.DeviceDefault.DayNight" android:icon="@mipmap/hiru_ic_launcher" tools:replace="android:icon">
         <service android:name="com.android.keychain.KeyChainService"
             android:exported="true">
             <intent-filter>
